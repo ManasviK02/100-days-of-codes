@@ -1,0 +1,33 @@
+/*
+ * Name : Manasvi
+ * Roll : 590041297
+ * Day :  Question: 1
+ * Date : 03-11-2026
+ *
+ * PROBLEM STATEMENT:
+ * Write a C program that opens an existing file (e.g., info.txt) and reads its contents using fgets(). The program should print all the lines to the console until EOF (end of file) is reached.
+ */
+#include <stdio.h>
+
+int main()
+{
+    FILE *fp;
+    char line[100];
+
+    fp = fopen("info.txt", "r");
+
+    if (fp == NULL)
+    {
+        printf("File could not be opened.");
+        return 1;
+    }
+
+    while (fgets(line, sizeof(line), fp) != NULL)
+    {
+        printf("%s", line);
+    }
+
+    fclose(fp);
+
+    return 0;
+}
