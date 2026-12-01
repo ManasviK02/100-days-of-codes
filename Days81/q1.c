@@ -1,0 +1,34 @@
+/*
+ * Name : Manasvi
+ * Roll : 590041297
+ * Day :  Question: 1
+ * Date : 03-11-2026
+ *
+ * PROBLEM STATEMENT:
+ * Create an enumeration for days (SUNDAY to SATURDAY) and print each day with its integer value.
+ */
+#include <stdio.h>
+
+enum days
+{
+    SUNDAY,
+    MONDAY,
+    TUESDAY,
+    WEDNESDAY,
+    THURSDAY,
+    FRIDAY,
+    SATURDAY
+};
+
+int main()
+{
+    printf("SUNDAY = %d\n", SUNDAY);
+    printf("MONDAY = %d\n", MONDAY);
+    printf("TUESDAY = %d\n", TUESDAY);
+    printf("WEDNESDAY = %d\n", WEDNESDAY);
+    printf("THURSDAY = %d\n", THURSDAY);
+    printf("FRIDAY = %d\n", FRIDAY);
+    printf("SATURDAY = %d\n", SATURDAY);
+
+    return 0;
+}
